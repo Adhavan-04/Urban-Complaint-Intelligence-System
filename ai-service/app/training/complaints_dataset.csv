@@ -1,0 +1,26 @@
+title,description,category,severity
+Broken water pipe flooding street,Major water leak causing severe flooding and traffic disruption,utilities,high
+Street light not working,"Street light has been out for a week, creating safety concerns",infrastructure,medium
+Garbage not collected for 3 days,"Garbage accumulating, causing health hazard and bad smell",sanitation,high
+Dangerous pothole on main road,Large pothole causing vehicle damage and accidents,infrastructure,high
+Noise pollution from construction,Construction site making excessive noise day and night,pollution,medium
+Collapsed building wall - emergency,"Building wall collapsed, immediate danger to public",safety,critical
+Dirty public restroom,Public restroom is extremely dirty and unhygienic,sanitation,medium
+Traffic signal malfunction,"Traffic light stuck on red, causing massive congestion",traffic,high
+Sewage overflow in residential area,"Sewage overflowing onto street, major health risk",sanitation,critical
+Illegal dumping of waste,"Illegal waste dumping site, environmental hazard",sanitation,medium
+Power outage in neighborhood,"No electricity for 12 hours, affecting many households",utilities,high
+Cracked pavement on sidewalk,"Small crack on sidewalk, minor tripping hazard",infrastructure,low
+Fire hazard - exposed wires,"Exposed electrical wires, potential fire and electrocution risk",safety,critical
+Overgrown vegetation blocking road,"Plants blocking road visibility, needs trimming",infrastructure,low
+Air pollution from factory,"Factory releasing toxic fumes, air quality very poor",pollution,high
+Missing manhole cover - dangerous,"Open manhole without cover, risk of fatal accidents",safety,critical
+Graffiti on public property,"Vandalism on public walls, aesthetic issue",other,low
+Water supply contamination,"Water tastes unusual, possible contamination",utilities,critical
+Road accident prone intersection,Dangerous intersection with frequent accidents,traffic,high
+Public park equipment broken,"Broken swings and slides, safety concern for children",infrastructure,medium
+Stray dogs causing safety issues,Pack of aggressive stray dogs threatening pedestrians,safety,high
+Bridge showing structural damage,Bridge has visible cracks and structural issues,infrastructure,high
+Chemical leak near school,Chemical spill from industrial area near school,pollution,critical
+Parking lot needs repair,"Parking lot has some potholes, needs maintenance",infrastructure,low
+Mosquito breeding in stagnant water,"Standing water creating mosquito problem, dengue risk",sanitation,high
